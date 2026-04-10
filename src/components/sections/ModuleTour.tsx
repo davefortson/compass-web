@@ -20,11 +20,12 @@ export default function ModuleTour() {
         <div className="text-center">
           <SectionLabel>INTERACTIVE TOUR</SectionLabel>
           <h2 className="font-heading font-black text-[42px] leading-tight text-brand-dark mt-4">
-            See Compass in action
+            See what Compass can build
           </h2>
-          <p className="font-body text-lg text-brand-muted max-w-[560px] mx-auto mt-4">
-            Examples shown across ecological portfolios &mdash; Compass works
-            across all impact domains.
+          <p className="font-body text-lg text-brand-muted max-w-[600px] mx-auto mt-4">
+            These are examples of intelligence tools built with Compass across
+            real impact domains. Each one started as a prototype built in under
+            a week.
           </p>
         </div>
 

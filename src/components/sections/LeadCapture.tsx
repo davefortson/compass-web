@@ -15,15 +15,15 @@ const ORG_TYPE_OPTIONS = [
   "Conservation / NGO",
   "Consumer Brand",
   "Foundation / Grantmaker",
-  "Government / Multilateral",
+  "Government / Municipal Sustainability",
   "Other",
 ];
 
 const BENEFITS = [
-  "A working Compass dashboard with your real data structure",
-  "At least one module configured for your use case",
+  "A working dashboard configured around your actual data structure",
+  "At least one module built for your highest-priority use case",
   "A 30-minute walkthrough with the Regen AI team",
-  "No commitment. No cost.",
+  "Most organizations see something meaningful within 72 hours",
 ];
 
 const inputClasses =
@@ -66,15 +66,16 @@ export function LeadCapture() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
           {/* LEFT - Value proposition */}
           <div>
-            <SectionLabel>FREE PROTOTYPE OFFER</SectionLabel>
+            <SectionLabel>FREE PROTOTYPE</SectionLabel>
 
             <h2 className="font-heading font-black text-[42px] leading-tight mt-4">
-              See Compass built for your organization — free
+              We&apos;ll build your prototype first.
             </h2>
 
             <p className="font-body text-lg text-brand-muted mt-6">
-              Tell us about your work. We&apos;ll build a complimentary Compass
-              prototype tailored to your data, your team, and your impact goals.
+              Tell us what you&apos;re working on. We&apos;ll build a working
+              Compass prototype tailored to your data structure, your team, and
+              your impact goals &mdash; before any contract or commitment.
             </p>
 
             <div className="mt-8 space-y-3">
@@ -93,7 +94,7 @@ export function LeadCapture() {
                 Prefer to talk first?
               </p>
               <Button variant="secondary" href={CALENDAR_URL}>
-                SCHEDULE A CONSULTATION &rarr;
+                Schedule a consultation &rarr;
               </Button>
             </div>
           </div>
@@ -233,11 +234,12 @@ export function LeadCapture() {
                 {/* Challenge (optional) */}
                 <div>
                   <label className="font-body font-bold text-sm text-brand-dark block mb-1">
-                    What&apos;s your biggest challenge with impact data today?
+                    What are you trying to do with your impact data?
                   </label>
                   <textarea
                     rows={3}
                     className={inputClasses}
+                    placeholder="Be as specific as you like"
                     {...register("challenge")}
                   />
                 </div>
@@ -249,7 +251,7 @@ export function LeadCapture() {
                   fullWidth
                   loading={isSubmitting}
                 >
-                  GET MY FREE PROTOTYPE
+                  Request My Free Prototype
                 </Button>
 
                 {submitError && (

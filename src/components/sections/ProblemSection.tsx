@@ -2,25 +2,35 @@
 
 import { useRef } from "react";
 import { motion, useInView } from "framer-motion";
-import { AlertTriangle, ShoppingCart, Globe } from "lucide-react";
+import { AlertTriangle, ShoppingCart, Globe, Building2, HeartHandshake } from "lucide-react";
 import { SectionLabel } from "../ui/SectionLabel";
 import { Card } from "../ui/Card";
 
 const CARDS = [
   {
     icon: AlertTriangle,
-    title: "Investors & Funders",
-    body: "Diligence on impact claims takes months. Data lives in PDFs, spreadsheets, and inboxes. There\u2019s no way to verify what\u2019s real.",
+    title: "Impact Investors & Fund Managers",
+    body: "Evaluating a project\u2019s real impact takes months. Data lives in PDFs, spreadsheets, and email chains. Without a structured, verified source of truth, diligence cycles drag and conviction comes late \u2014 or not at all.",
+  },
+  {
+    icon: Globe,
+    title: "Conservation Organizations & NGOs",
+    body: "Field monitoring generates rich data. But turning that monitoring output into verifiable, fundable evidence is slow and expensive. The organizations doing the best work often can\u2019t tell the clearest story.",
+  },
+  {
+    icon: Building2,
+    title: "Municipal & Government Sustainability Offices",
+    body: "Climate action commitments span dozens of programs \u2014 renewable energy, water, transportation, emissions. Data is scattered across departments and systems. Reporting to councils, regulators, and the public from a single source of truth feels impossible.",
+  },
+  {
+    icon: HeartHandshake,
+    title: "Food Systems & Grant-Making Organizations",
+    body: "Grant cycles, project registries, and outcome reporting run on disconnected tools. Allocating funds, reviewing applications, and tracking whether interventions are working requires manual effort that doesn\u2019t scale.",
   },
   {
     icon: ShoppingCart,
     title: "Brands & Supply Chains",
-    body: "Sustainability commitments require traceable evidence. Without structured claims data, reporting is slow, inconsistent, and vulnerable.",
-  },
-  {
-    icon: Globe,
-    title: "NGOs & Grantmakers",
-    body: "Field data is rich but unstructured. Turning monitoring outputs into verifiable, fundable evidence is expensive and time-consuming.",
+    body: "Sustainability commitments require traceable evidence across suppliers and landscapes. Without structured data and verifiable outcomes, reporting is slow, inconsistent, and legally exposed.",
   },
 ];
 
@@ -57,11 +67,8 @@ export default function ProblemSection() {
         >
           <SectionLabel>THE CHALLENGE</SectionLabel>
 
-          <h2
-            className="font-heading font-black text-[42px] text-brand-dark leading-tight mt-4"
-            style={{ whiteSpace: "pre-line" }}
-          >
-            {"Your impact data is scattered.\nYour stakeholders demand proof."}
+          <h2 className="font-heading font-black text-[42px] text-brand-dark leading-tight mt-4">
+            The problem every impact organization faces
           </h2>
         </motion.div>
 
@@ -112,9 +119,9 @@ export default function ProblemSection() {
             className="text-lg text-brand-muted max-w-[640px] mx-auto leading-relaxed"
             style={{ fontFamily: "var(--font-body)" }}
           >
-            Compass solves this — with a single platform that makes impact data
-            legible, traceable, and deployable. From raw field data to verified
-            claims to revenue-generating assets.
+            Compass solves this &mdash; with a single platform that makes impact data
+            legible, traceable, and deployable. From scattered data to activated
+            intelligence.
           </p>
 
           <a

@@ -15,7 +15,7 @@ const PRIVACY_CARDS = [
   {
     icon: Database,
     title: "Client-Controlled Storage",
-    body: "You own your claims data outright. Export, migrate, or connect to your own systems at any time \u2014 no lock-in.",
+    body: "You own your impact data outright. Export, migrate, or connect to your own systems at any time \u2014 no lock-in.",
   },
   {
     icon: Plug,
@@ -26,10 +26,10 @@ const PRIVACY_CARDS = [
 
 const TRUST_BADGES = [
   { label: "Regen Ledger Verified", icon: Link2 },
-  { label: "SOC2-Ready Architecture", icon: Lock },
-  { label: "TNFD / SBTi Compatible", icon: Globe },
-  { label: "GRI Compatible", icon: Target },
+  { label: "Open Ecological Data Standards", icon: Globe },
   { label: "SDG-Aligned", icon: Globe },
+  { label: "TNFD Compatible", icon: Globe },
+  { label: "GRI Compatible", icon: Target },
   { label: "Audit-Ready Exports", icon: FileText },
 ];
 
@@ -80,7 +80,7 @@ export default function PrivacySection() {
           <SectionLabel light>DATA SOVEREIGNTY</SectionLabel>
 
           <h2 className="font-heading font-black text-[42px] text-white leading-tight mt-4">
-            Your data. Your claims. Your control.
+            Your data. Your outcomes. Your control.
           </h2>
         </motion.div>
 

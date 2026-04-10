@@ -2,7 +2,7 @@
 
 import { useState, useRef } from "react";
 import { motion, AnimatePresence, useInView } from "framer-motion";
-import { TrendingUp, Leaf, Package, HeartHandshake, ChevronDown } from "lucide-react";
+import { TrendingUp, Leaf, Package, HeartHandshake, Building2, ChevronDown } from "lucide-react";
 import { SectionLabel } from "../ui/SectionLabel";
 import { PERSONAS } from "../../lib/constants";
 import type { LucideIcon } from "lucide-react";
@@ -12,6 +12,7 @@ const iconMap: Record<string, LucideIcon> = {
   Leaf,
   Package,
   HeartHandshake,
+  Building2,
 };
 
 function PersonaContent({
@@ -60,21 +61,6 @@ function PersonaContent({
           </span>
         ))}
       </div>
-
-      <blockquote className="border-l-4 border-brand-green pl-6 mt-8">
-        <p
-          className="font-body text-lg italic text-brand-dark"
-          style={{ fontFamily: "var(--font-body)" }}
-        >
-          &ldquo;{persona.quote}&rdquo;
-        </p>
-        <p
-          className="font-body text-sm text-brand-grey mt-2"
-          style={{ fontFamily: "var(--font-body)" }}
-        >
-          {persona.attribution}
-        </p>
-      </blockquote>
     </div>
   );
 }
@@ -96,10 +82,10 @@ export default function PersonaSection() {
           animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
           transition={{ duration: 0.6, ease: "easeOut" as const }}
         >
-          <SectionLabel>BUILT FOR YOUR WORK</SectionLabel>
+          <SectionLabel>WHO IT&apos;S FOR</SectionLabel>
 
           <h2 className="font-heading font-black text-[42px] text-brand-dark leading-tight mt-4">
-            Compass works the way your team thinks
+            Built for your organization&apos;s work
           </h2>
         </motion.div>
 
