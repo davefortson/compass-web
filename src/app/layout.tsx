@@ -2,19 +2,19 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Compass by Regen — Impact Intelligence Platform",
+  title: "Compass by Regen — Impact Intelligence for Ecological & Social Organizations",
   description:
-    "The impact data platform purpose-built for claims. Ingest, verify, and deploy ecological and social data with AI tools and blockchain traceability.",
+    "Compass builds bespoke AI-powered intelligence tools for conservation organizations, impact investors, and sustainability teams. We build your prototype first — no cost, no commitment.",
   openGraph: {
     title: "Compass by Regen",
-    description: "Turn impact data into decisions, revenue, and trust.",
+    description: "Bespoke intelligence tools for organizations running on impact data.",
     url: "https://compass.regen.network",
     siteName: "Compass by Regen",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Compass by Regen — Impact Intelligence Platform",
+    title: "Compass by Regen — Impact Intelligence for Ecological & Social Organizations",
   },
 };
 

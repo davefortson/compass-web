@@ -40,10 +40,7 @@ export default function Footer() {
 
         {/* Tagline */}
         <p className="font-body text-sm text-white/50 mt-8">
-          Impact intelligence for every domain.
-        </p>
-        <p className="font-body text-base text-white/40 mt-1">
-          Intelligence built for impact that lasts.
+          Bespoke intelligence tools for organizations running on impact data.
         </p>
 
         {/* Divider */}

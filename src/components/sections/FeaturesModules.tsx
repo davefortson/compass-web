@@ -12,6 +12,7 @@ import {
   Search,
   FileText,
   Building2,
+  Map,
 } from "lucide-react";
 import { SectionLabel } from "../ui/SectionLabel";
 import { GradientText } from "../ui/GradientText";
@@ -26,9 +27,9 @@ const ALL_FEATURES = [
   },
   {
     icon: Cpu,
-    title: "Claims Engine",
+    title: "Impact Intelligence Engine",
     description:
-      "AI-powered ingestion that turns raw field data, PDFs, and spreadsheets into structured, verifiable impact claims.",
+      "AI-powered ingestion that turns raw field data, PDFs, and spreadsheets into structured, verifiable impact evidence.",
   },
   {
     icon: Bot,
@@ -40,13 +41,13 @@ const ALL_FEATURES = [
     icon: FileOutput,
     title: "Reports Module",
     description:
-      "Custom, automated, registry-ready reports. One click from verified claims to polished deliverable.",
+      "Custom, automated, registry-ready reports. One click from verified outcomes to polished deliverable.",
   },
   {
     icon: Link,
-    title: "Regen Ledger / Trust Layer",
+    title: "Verification Layer (Regen Ledger)",
     description:
-      "Every claim logged on-chain. Immutable, traceable, and independently verifiable by auditors and investors.",
+      "Every outcome can be anchored on-chain. Immutable, traceable, and independently verifiable by auditors and investors. Opt-in.",
   },
   {
     icon: TrendingUp,
@@ -62,7 +63,7 @@ const ALL_FEATURES = [
   },
   {
     icon: FileText,
-    title: "Basic Impact Reporting",
+    title: "Impact Reporting",
     description:
       "Standard impact summaries and shareable briefs ready for funders and partners.",
   },
@@ -70,7 +71,13 @@ const ALL_FEATURES = [
     icon: Building2,
     title: "Organization Profile",
     description:
-      "Your verified identity on Compass \u2014 a trusted anchor for all your claims.",
+      "Your verified identity on Compass \u2014 a trusted anchor for all your impact evidence.",
+  },
+  {
+    icon: Map,
+    title: "Regional & Landscape Intelligence",
+    description:
+      "Overlay public datasets \u2014 satellite imagery, soil carbon baselines, climate risk data, biodiversity indices \u2014 on your portfolio to surface landscape-level insights and prioritization signals.",
   },
 ];
 
@@ -98,10 +105,10 @@ export default function FeaturesModules() {
         <div className="text-center">
           <SectionLabel>PLATFORM OVERVIEW</SectionLabel>
           <h2 className="font-heading font-black text-[42px] leading-tight text-brand-dark mt-4">
-            What Compass Does
+            What Compass includes
           </h2>
           <p className="font-body text-lg text-brand-muted max-w-[600px] mx-auto mt-4">
-            Everything your team needs to ingest, verify, analyze, and deploy
+            Everything your team needs to organize, verify, and activate
             impact data &mdash; in one place.
           </p>
         </div>

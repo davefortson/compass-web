@@ -26,6 +26,4 @@ export interface PersonaData {
   headline: string;
   body: string;
   modules: string[];
-  quote: string;
-  attribution: string;
 }

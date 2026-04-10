@@ -3,10 +3,8 @@
 import { useRef, useState } from "react";
 import { motion, useInView } from "framer-motion";
 import {
-  Upload,
   Layers,
   Shield,
-  Brain,
   Rocket,
   Lock,
   Link,
@@ -16,39 +14,25 @@ import { SectionLabel } from "../ui/SectionLabel";
 
 const STEPS = [
   {
-    id: "ingest",
-    label: "INGEST",
-    icon: Upload,
-    title: "Connect Your Data",
-    body: "Upload documents, connect APIs, or link third-party databases. Compass ingests field reports, MRV data, spreadsheets, and more.",
-  },
-  {
-    id: "structure",
-    label: "STRUCTURE",
+    id: "organize",
+    label: "ORGANIZE",
     icon: Layers,
-    title: "Claims Catalog",
-    body: "AI organizes your data into structured impact claims \u2014 tagged, categorized, and ready to query.",
+    title: "Connect your data",
+    body: "We connect to your existing data sources \u2014 field reports, monitoring data, spreadsheets, third-party databases \u2014 and build a structured, queryable impact library tailored to how your team works. No rip-and-replace required.",
   },
   {
     id: "verify",
     label: "VERIFY",
     icon: Shield,
-    title: "Regen Ledger",
-    body: "Every claim is logged on the Regen Ledger \u2014 immutable, traceable, and independently verifiable.",
+    title: "Structure around open standards",
+    body: "Every outcome is structured around open ecological and social data standards. Organizations that need audit-grade traceability can anchor their data to the Regen Ledger \u2014 an immutable, independently verifiable record. Your data stays yours.",
   },
   {
-    id: "analyze",
-    label: "ANALYZE",
-    icon: Brain,
-    title: "Regen AI Hub",
-    body: "Agentic tools surface trends, flag risks, run diligence workflows, and generate insights across your claims library.",
-  },
-  {
-    id: "deploy",
-    label: "DEPLOY",
+    id: "activate",
+    label: "ACTIVATE",
     icon: Rocket,
-    title: "Reports & Revenue",
-    body: "Generate reports, share verified data with stakeholders, unlock market opportunities, and tell your impact story.",
+    title: "Deploy intelligence tools",
+    body: "AI-powered tools built on your verified data \u2014 portfolio dashboards, one-click reports, risk and trend analysis, diligence workflows, and impact narratives. Built for the way your team thinks, not generic SaaS defaults.",
   },
 ];
 
@@ -247,20 +231,17 @@ export default function HowItWorks() {
           transition={{ duration: 0.6, ease: "easeOut" as const }}
           className="text-center"
         >
-          <SectionLabel light>HOW COMPASS WORKS</SectionLabel>
+          <SectionLabel light>HOW IT WORKS</SectionLabel>
 
           <h2 className="font-heading font-black text-[42px] text-white leading-tight mt-4">
-            One platform. From raw data to trusted claims.
+            How Compass works
           </h2>
 
           <p
             className="text-lg text-brand-cream max-w-[620px] mx-auto mt-5 leading-relaxed"
             style={{ fontFamily: "var(--font-body)" }}
           >
-            No more stitching together spreadsheets, registries, and one-off
-            reports. Compass gives every person on your team &mdash; field
-            staff, analysts, funders &mdash; a single, verified source of
-            truth.
+            One engagement. From scattered data to activated intelligence.
           </p>
         </motion.div>
 

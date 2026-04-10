@@ -138,7 +138,7 @@ export default function Navbar() {
                   border: "none",
                 }}
               >
-                GET FREE PROTOTYPE
+                GET YOUR FREE PROTOTYPE
               </button>
             </div>
 
@@ -224,7 +224,7 @@ export default function Navbar() {
                     border: "none",
                   }}
                 >
-                  GET FREE PROTOTYPE
+                  GET YOUR FREE PROTOTYPE
                 </button>
               </div>
             </div>
